@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.8.9"
+  version: "1.8.13"
 
 package:
   name: azure-monitor-opentelemetry
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/azure-monitor-opentelemetry/azure_monitor_opentelemetry-${{ version }}.tar.gz
-  sha256: 9cda4481c52e02cb3e8e11a34d2491fb07000ed32ee655d75de0747e7d24fea7
+  sha256: 9e6d199de561b97815c9fb67e6a500b1f272c5870c3cd1a5c469c707817468af
 
 build:
   number: 0
